@@ -9,6 +9,9 @@ snapshot_backup_commit_7ee89fd/
 _backup*/
 *snapshot*/
 
+# Local-only projects
+MUB/
+
 # Node & Next.js
 node_modules/
 **/node_modules/
